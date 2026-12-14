@@ -1,0 +1,16 @@
+2.2 Avtomatsko iskanje topologije vezja
+
+Cilj teme je vzpostavitev metodologije, ki za podano specifikacijo delovanja samodejno poišče topologijo 
+gensko regulatornega omrežja, ki to specifikacijo izpolnjuje. 
+Specifikacija je lahko podana s pravilnostno tabelo, z želenim časovnim potekom izhoda ali s kriterijsko 
+funkcijo, ki meri odstopanje od želenega odziva. Prostor topologij je diskreten in kombinatorično velik, 
+zato je naloga zanimiva predvsem z algoritmičnega vidika.
+
+V svojem delu primerjajte vsaj dva različna pristopa iskanja, ki izhajata iz metod, kot so genetski 
+algoritmi in simulirano ohlajanje, večkriterijske pristope ter pristope na osnovi gradientnega spusta. Pri 
+vrednotenju bodite pozorni na to, da iskanje topologije in iskanje vrednosti kinetičnih parametrov potekata 
+hkrati: topologija brez ustreznih parametrov ne deluje, zato je potrebno gnezdeno iskanje ali skupna 
+parametrizacija. Rezultate ovrednotite ne le glede na najdeno rešitev, ampak tudi glede na število potrebnih 
+simulacij in glede na robustnost najdenih rešitev. Izhodišče za delo predstavljajo stare seminarske naloge 
+na podobno temo (glej npr. poglavji Zasnova gensko regulatornih omrežij z gradientnim spustom in Evolucijsko 
+načrtovanje minimalnega sintetičnega genskega vezja za realizacijo polnega seštevalnika iz zbirke 2025/2026).
